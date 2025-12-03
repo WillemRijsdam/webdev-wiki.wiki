@@ -1,0 +1,1 @@
+JavaScript is een veelgebruikte Scripttaal om webpagina's interactief te maken en webapplicaties te ontwikkelen. Naast HTML en CSS is JavaScript een van de kerntechnologieën van het wereldwijde web.
